@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account – Queuora</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f2e63'/%3E%3Cg class='q-ink' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='15' r='8' stroke-width='3'/%3E%3Cpath d='M15 11v4.3l2.8 1.6' stroke-width='2'/%3E%3C/g%3E%3Cpath class='q-tail' d='M20.6 20.6l5 5' fill='none' stroke='%2360a5fa' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body class="site bg-[#f5f9ff] dark:bg-[#09172e] text-[15px] text-[#365075] dark:text-blue-100">
+<div class="auth grid grid-cols-1 min-[901px]:grid-cols-[minmax(0,1fr)_min(620px,48%)] min-h-screen p-4 max-[900px]:pb-[68px]">
+  <form class="w-[min(400px,100%)] m-auto flex flex-col gap-3.5" data-next="dashboard.html">
+    <a class="logo inline-flex items-center gap-2.5 font-bold text-[20px] tracking-[-0.4px] text-[#0a1e3d] dark:text-white" href="index.html"><svg class="mark-svg flex-none w-[30px] h-[30px]" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-600 dark:text-blue-400">ora</em></span></a>
+    <h1 class="text-[34px] font-semibold tracking-[-0.02em] leading-[1.2] mt-5 text-[#0a1e3d] dark:text-white">Create your <em class="text-blue-600 dark:text-blue-400">account</em></h1>
+    <p class="muted text-[#4b6484] dark:text-blue-300">Three channels free, for as long as you like.</p>
+    <button type="button" class="btn btn-ghost btn-block" data-toast="Continuing with Google…">Sign up with Google</button>
+    <div class="or flex items-center gap-3 text-[#4b6484] dark:text-blue-300 text-[13px] before:content-[''] before:flex-1 before:h-px before:bg-blue-100 dark:before:bg-[#1e3a6e] after:content-[''] after:flex-1 after:h-px after:bg-blue-100 dark:after:bg-[#1e3a6e]">or with email</div>
+    <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Full name</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="text" placeholder="Upasi Shah" required></label>
+    <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Work email</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="email" placeholder="upasi@upasistudio.co" pattern=".+@.+\..+" data-error="Enter a valid email address" required></label>
+    <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Password</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="password" minlength="8" data-error="That password is too short or has no number." pattern="(?=.*\d).{8,}" title="Use 8 or more characters with a number." required><small class="muted text-[#4b6484] dark:text-blue-300">Use 8 or more characters with a number.</small></label>
+    <label class="check flex items-center gap-2"><input class="w-[18px] h-[18px] accent-blue-700" type="checkbox" checked required><span>I agree to the <a class="text-blue-700 dark:text-blue-400 underline" href="privacy.html#terms">Terms of Service</a> and <a class="text-blue-700 dark:text-blue-400 underline" href="privacy.html">Privacy Policy</a></span></label>
+    <button class="btn btn-primary btn-block">Create free account</button>
+    <p><b>Already have an account?</b> <a class="text-blue-700 dark:text-blue-400 font-semibold hover:underline" href="login.html">Log in →</a></p>
+  </form>
+  <aside class="aside dk hidden min-[901px]:flex bg-[#0f2e63] text-white rounded-[28px] p-14 flex-col justify-center gap-8">
+    <p><span class="badge !bg-blue-100 !text-[#0f2e63]">Free plan · no card needed</span></p>
+    <h2 class="text-white text-[34px] leading-[1.2] font-serif italic font-normal">A posting habit that keeps itself</h2>
+    <ul><li class="mb-3 text-base">Queue posts for Instagram, LinkedIn, X, Facebook and TikTok</li><li class="mb-3 text-base">See every gap in your month before it happens</li><li class="mb-3 text-base">Catch ideas now, finish them later</li><li class="mb-3 text-base">Learn from plain, friendly reports</li></ul>
+    <div class="row flex items-center gap-3"><i class="ch ig">IG</i><i class="ch li">in</i><i class="ch xx">X</i><i class="ch fb">f</i><i class="ch tt">♪</i></div>
+  </aside>
+</div>
+  <script src="assets/js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

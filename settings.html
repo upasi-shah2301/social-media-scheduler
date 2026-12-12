@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings – Queuora</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f2e63'/%3E%3Cg class='q-ink' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='15' r='8' stroke-width='3'/%3E%3Cpath d='M15 11v4.3l2.8 1.6' stroke-width='2'/%3E%3C/g%3E%3Cpath class='q-tail' d='M20.6 20.6l5 5' fill='none' stroke='%2360a5fa' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+<div class="app grid grid-cols-1 min-[901px]:grid-cols-[256px_minmax(0,1fr)] min-h-screen text-[14px] text-[#365075] dark:text-blue-100">
+  <aside class="side sticky top-0 h-screen overflow-y-auto bg-white dark:bg-[#0d203d] border-r border-blue-100 dark:border-[#1e3a6e] py-5 px-4 flex flex-col gap-1">
+    <a class="logo inline-flex items-center gap-2.5 font-bold text-[20px] tracking-[-0.4px] text-[#0a1e3d] dark:text-white leading-6 px-2 pt-1 pb-[18px]" href="dashboard.html"><svg class="mark-svg flex-none w-[30px] h-[30px]" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-600 dark:text-blue-400">ora</em></span></a>
+    <a class="btn btn-primary btn-block !h-[46px] flex-none text-[14px] font-bold" href="create-post.html">+ Create post</a>
+    <nav class="flex flex-col gap-0.5 pt-4 pb-2"><a href="dashboard.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Dashboard</a><a href="create-post.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Create post</a><a href="queue.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>Queue</a><a href="calendar.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Calendar</a><a href="drafts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg>Drafts</a><a href="analytics.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V7M17 17v-8"/></svg>Analytics</a><a href="settings.html" class="on" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4"/></svg>Settings</a></nav>
+    <h4 class="text-[11px] tracking-[1.2px] font-bold text-[#4b6484] dark:text-blue-300 px-2">CHANNELS</h4>
+    <ul class="chs flex flex-col gap-0.5 pt-0.5"><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch ig">IG</i>upasi.studio<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">12</em></li><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch li">in</i>Upasi Studio Co.<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">8</em></li><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch xx">X</i>@upasistudio<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">5</em></li><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch fb">f</i>Upasi Studio Café<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">3</em></li></ul>
+    <div class="plan mt-auto border border-blue-200 dark:border-[#254b8c] bg-[#eaf2ff] dark:bg-[#0a1a33] rounded-[14px] p-4 text-xs"><b class="text-sm text-[#0a1e3d] dark:text-white">Free plan</b><p>3 of 3 channels · 24 of 30 posts</p><div class="bar h-1.5 rounded-full bg-blue-100 dark:bg-[#1e3a6e] my-2 overflow-hidden"><i style="--w:80%"></i></div><a class="text-blue-700 dark:text-blue-400 font-semibold text-[13px]" href="pricing.html">Upgrade to Essentials →</a></div>
+  </aside>
+  <div class="scrim hidden"></div>
+  <div class="min-w-0">
+    <header class="top sticky top-0 z-10 h-[68px] flex items-center gap-2 sm:gap-3 px-3 sm:px-8 bg-white dark:bg-[#0d203d] border-b border-blue-100 dark:border-[#1e3a6e]">
+      <button type="button" class="icon-btn menu-btn w-[38px] h-[38px] rounded-full border border-blue-200 dark:border-[#254b8c] bg-white dark:bg-[#0d203d] text-[#4b6484] dark:text-blue-300 grid min-[901px]:hidden place-items-center flex-none" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <h1 class="text-[17px] sm:text-[20px] font-bold mr-auto min-w-0 truncate text-[#0a1e3d] dark:text-white">Settings</h1>
+      <label class="search hidden min-[1201px]:flex items-center gap-2 w-[clamp(180px,20vw,280px)] h-10 px-3 rounded-[10px] bg-[#eaf2ff] dark:bg-[#0a1a33] text-[#4b6484] dark:text-blue-300"><svg class="!w-6 !h-6" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input class="border-0 bg-transparent w-full min-w-0 outline-0 text-sm" placeholder="Search posts…" aria-label="Search posts"><kbd class="bg-white dark:bg-[#0d203d] border border-blue-100 dark:border-[#1e3a6e] rounded-[5px] py-px px-1.5 font-semibold text-[11px] leading-[13px] text-[#4b6484] dark:text-blue-300 whitespace-nowrap">⌘K</kbd></label>
+      <div class="dd"><button type="button" class="pill dd-btn hidden sm:inline-flex items-center gap-2 h-10 pl-2 pr-2.5 border border-blue-200 dark:border-[#254b8c] bg-white dark:bg-[#0d203d] text-[#0a1e3d] dark:text-white rounded-full font-semibold text-[13px]" aria-expanded="false"><span class="stack flex"><i class="ch ig">IG</i><i class="ch li">in</i><i class="ch xx">X</i></span><span class="pill-label">All channels</span><svg class="chev !w-6 !h-6 text-[#4b6484] dark:text-blue-300" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><ul class="dd-list right"><li><button type="button" data-filter="">All channels</button></li><li><button type="button" data-filter="ig"><i class="ch ig">IG</i>upasi.studio</button></li><li><button type="button" data-filter="li"><i class="ch li">in</i>Upasi Studio Co.</button></li><li><button type="button" data-filter="xx"><i class="ch xx">X</i>@upasistudio</button></li><li><button type="button" data-filter="fb"><i class="ch fb">f</i>Upasi Studio Café</button></li></ul></div>
+      <button type="button" class="icon-btn w-[38px] h-[38px] rounded-full border border-blue-200 dark:border-[#254b8c] bg-white dark:bg-[#0d203d] text-[#4b6484] dark:text-blue-300 grid place-items-center flex-none" aria-label="Notifications" data-toast="Couldn't publish to Facebook. Page token expired." data-type="err"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 21h4"/></svg></button>
+      <div class="dd"><button type="button" class="who dd-btn flex items-center gap-1.5 cursor-pointer" aria-expanded="false" aria-label="Account"><span class="avatar w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gradient-to-br from-blue-600 to-[#0f2e63] text-white grid place-items-center font-bold text-[13px] flex-none">US</span><svg class="chev !w-6 !h-6 text-[#4b6484] dark:text-blue-300 max-sm:hidden" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><ul class="dd-list right"><li><a href="settings.html#profile">Profile</a></li><li><a href="settings.html#billing">Billing</a></li><li><a href="index.html">View website</a></li><li><a href="index.html">Log out</a></li></ul></div>
+    </header>
+    <main class="content p-4 sm:p-8 flex flex-col gap-6">
+      <nav class="tabs"><button type="button" class="on" onclick="profile.scrollIntoView()">Profile</button><button type="button" onclick="channels.scrollIntoView({block:'center'})">Channels</button><button type="button" onclick="notifications.scrollIntoView({block:'center'})">Notifications</button><button type="button" onclick="billing.scrollIntoView({block:'center'})">Billing</button></nav>
+      <div class="set grid grid-cols-1 min-[1201px]:grid-cols-[minmax(0,720px)_minmax(0,380px)] gap-5 items-start">
+        <div class="stackv flex flex-col gap-5 min-w-0">
+          <form class="card min-w-0" id="profile" data-saved="Changes saved">
+            <h3 class="font-semibold text-[#0a1e3d] dark:text-white">Profile</h3>
+            <div class="row wrapf flex items-center flex-wrap gap-3 mt-4"><span class="avatar w-16 h-16 text-[22px] rounded-full bg-gradient-to-br from-blue-600 to-[#0f2e63] text-white grid place-items-center font-bold flex-none">US</span><button type="button" class="btn btn-ghost" data-toast="Select a JPG or PNG under 5 MB">Upload photo</button><button type="button" class="btn btn-link" data-toast="Profile photo removed">Remove</button></div>
+            <div class="form2 grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
+              <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Full name</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="text" value="Upasi Shah"></label>
+              <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Email</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="email" value="upasi@upasistudio.co"></label>
+              <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Workspace name</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="text" value="Upasi Studio Co."></label>
+              <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Time zone</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="text" value="(GMT+05:30) India Standard Time"></label>
+            </div>
+            <div class="row flex items-center justify-end gap-3"><button type="reset" class="btn btn-link">Cancel</button><button class="btn btn-primary">Save changes</button></div>
+          </form>
+          <section class="card min-w-0" id="channels">
+            <h3 class="font-semibold text-[#0a1e3d] dark:text-white">Connected channels</h3>
+            <ul class="lines">
+              <li class="flex items-center flex-wrap sm:flex-nowrap gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><i class="ch ig">IG</i><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">upasi.studio</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">Instagram Business · connected Mar 2025</span></div><button type="button" class="btn btn-ghost max-sm:ml-auto" data-connect>Disconnect</button></li>
+              <li class="flex items-center flex-wrap sm:flex-nowrap gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><i class="ch li">in</i><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">Upasi Studio Co.</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">LinkedIn Page · connected Jan 2026</span></div><button type="button" class="btn btn-ghost max-sm:ml-auto" data-connect>Disconnect</button></li>
+              <li class="flex items-center flex-wrap sm:flex-nowrap gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><i class="ch xx">X</i><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">@upasistudio</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">X profile · connected Feb 2026</span></div><button type="button" class="btn btn-ghost max-sm:ml-auto" data-connect>Disconnect</button></li>
+              <li class="flex items-center flex-wrap sm:flex-nowrap gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><i class="ch fb">f</i><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">Upasi Studio Café</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">Facebook Page · token expires in 6 days</span></div><button type="button" class="btn btn-ghost max-sm:ml-auto" data-toast="Facebook Page reconnected">Reconnect</button></li>
+              <li class="flex items-center flex-wrap sm:flex-nowrap gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><i class="ch tt">♪</i><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">TikTok</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">Not connected</span></div><button type="button" class="btn btn-primary max-sm:ml-auto" data-connect>Connect</button></li>
+            </ul>
+          </section>
+        </div>
+        <div class="stackv flex flex-col gap-5 min-w-0">
+          <section class="card plan-card !bg-blue-700 dark:!bg-blue-700 text-white !border-0 min-w-0" id="billing">
+            <h4 class="text-blue-200 text-[11px] tracking-[0.08em] font-bold">CURRENT PLAN</h4>
+            <h2 class="text-white text-2xl font-semibold my-1">Free</h2>
+            <p class="text-blue-50">3 channels · 30 scheduled posts a month. Upgrade for unlimited posts, analytics history and team approvals.</p>
+            <div class="bar h-1.5 rounded-full my-2 overflow-hidden" style="background:#ffffff40"><i style="--w:80%;--c:#ffffff"></i></div>
+            <p class="small text-xs text-blue-100">24 of 30 posts used this month</p>
+            <a class="btn btn-lime btn-block mt-3" href="pricing.html">Upgrade to Essentials</a>
+          </section>
+          <section class="card row between flex items-center justify-between flex-wrap sm:flex-nowrap gap-3 min-w-0"><div><h3 class="font-semibold text-[#0a1e3d] dark:text-white">Appearance</h3><p class="muted small text-xs text-[#4b6484] dark:text-blue-300">Light and dark screens</p></div><button type="button" class="btn btn-ghost" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8 8 0 0 1 10 4a8 8 0 1 0 10 10z"/></svg>Switch theme</button></section>
+          <section class="card row between flex items-center justify-between flex-wrap sm:flex-nowrap gap-3 min-w-0"><div><h3 class="font-semibold text-[#0a1e3d] dark:text-white">Account</h3><p class="muted small text-xs text-[#4b6484] dark:text-blue-300">Signed in as upasi@upasistudio.co</p></div><a class="btn btn-ghost" href="index.html">Log out</a></section>
+          <section class="card min-w-0" id="notifications">
+            <h3 class="font-semibold text-[#0a1e3d] dark:text-white">Notifications</h3>
+            <ul class="lines">
+              <li class="flex items-center gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">Post published</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">When a scheduled post goes live</span></div><input type="checkbox" class="switch" aria-label="Post published" checked></li>
+              <li class="flex items-center gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">Post failed</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">If a channel rejects a post</span></div><input type="checkbox" class="switch" aria-label="Post failed" checked></li>
+              <li class="flex items-center gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">Weekly report</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">Analytics summary every Monday</span></div><input type="checkbox" class="switch" aria-label="Weekly report" checked></li>
+              <li class="flex items-center gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">Queue running low</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">When fewer than 3 posts are queued</span></div><input type="checkbox" class="switch" aria-label="Queue running low"></li>
+              <li class="flex items-center gap-3 py-3 border-b border-blue-100 dark:border-[#1e3a6e]"><div class="mr-auto"><b class="block text-[#0a1e3d] dark:text-white">Product updates</b><span class="small muted text-xs text-[#4b6484] dark:text-blue-300">New features and tips from Queuora</span></div><input type="checkbox" class="switch" aria-label="Product updates"></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<dialog class="m-auto border-0 rounded-[18px] p-6 w-[min(388px,92vw)] bg-white dark:bg-[#0d203d] text-[#365075] dark:text-blue-100" id="confirm"><form method="dialog"><h2 class="text-[19px] font-semibold mt-3 mb-2 text-[#0a1e3d] dark:text-white">Delete this scheduled post?</h2><p class="muted text-[#4b6484] dark:text-blue-300">It won't be published, and its slot will open up for another post.</p>
+<label class="check flex items-center gap-2 my-4"><input class="w-[18px] h-[18px] accent-blue-700" type="checkbox" checked>Also remove the LinkedIn copy of this post</label>
+<div class="row flex items-center gap-3"><button class="btn btn-ghost btn-block" value="keep">Keep post</button><button class="btn btn-danger btn-block" value="delete">Delete post</button></div></form></dialog>
+  <script src="assets/js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

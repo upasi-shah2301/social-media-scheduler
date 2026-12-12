@@ -1,0 +1,14 @@
+{
+  "name": "queuora-social-media-scheduler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Queuora social media scheduler built with Tailwind CSS",
+  "scripts": {
+    "build:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solutions – Queuora</title>
+  <meta name="description" content="Queuora for creators, small brands and agencies.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f2e63'/%3E%3Cg class='q-ink' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='15' r='8' stroke-width='3'/%3E%3Cpath d='M15 11v4.3l2.8 1.6' stroke-width='2'/%3E%3C/g%3E%3Cpath class='q-tail' d='M20.6 20.6l5 5' fill='none' stroke='%2360a5fa' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+
+  <header class="site-header sticky top-0 z-20 bg-white dark:bg-[#091830] transition-shadow duration-200">
+    <div class="header-inner min-h-[68px] min-[901px]:min-h-[84px] mx-auto px-4 sm:px-6 xl:px-20 flex min-[901px]:grid min-[901px]:grid-cols-[1fr_auto_1fr] min-[901px]:max-[1000px]:grid-cols-[auto_1fr_auto] items-center justify-between">
+      <a href="index.html" class="brand inline-flex items-center gap-2.5 text-[22px] font-bold tracking-[-0.5px] text-[#0a1e3d] dark:text-white"><svg class="mark-svg flex-none" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-600 dark:text-blue-400">ora</em></span></a>
+      <button class="menu-toggle hidden max-[900px]:block w-10 h-10" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span class="block w-[22px] h-0.5 my-[5px] mx-auto bg-[#0a1e3d] dark:bg-white transition-all duration-200"></span>
+        <span class="block w-[22px] h-0.5 my-[5px] mx-auto bg-[#0a1e3d] dark:bg-white transition-all duration-200"></span>
+        <span class="block w-[22px] h-0.5 my-[5px] mx-auto bg-[#0a1e3d] dark:bg-white transition-all duration-200"></span>
+      </button>
+      <div class="menu flex-1 flex items-center min-[901px]:contents" id="menu">
+        <nav class="nav flex min-[901px]:flex-row flex-col min-[901px]:items-center items-stretch min-[901px]:gap-5 xl:gap-8 min-[901px]:max-[1000px]:gap-3.5 min-[901px]:col-start-2 min-[901px]:row-start-1 min-[901px]:justify-self-center xl:relative xl:-left-2.5 min-[1280px]:left-[-16.5px] text-[18px] min-[901px]:text-[15px] leading-[18px] text-[#365075] dark:text-blue-100" aria-label="Main">
+          <a href="index.html" class="max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]">Home</a>
+          <div class="dd"><button type="button" class="dd-btn cursor-pointer whitespace-nowrap max-[900px]:flex max-[900px]:w-full max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px] text-[#365075] dark:text-blue-100 leading-[18px]" aria-expanded="false">Features ▾</button><ul class="dd-list"><li><a href="features.html">All features</a></li><li><a href="features.html#planning">Calendar planning</a></li><li><a href="features.html#scheduling">Queue publishing</a></li><li><a href="social-analytics.html">Analytics reports</a></li><li><a href="solutions.html">Team workflow</a></li></ul></div>
+          <a href="solutions.html" class="active max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]" aria-current="page">Solutions</a>
+          <a href="social-analytics.html" class="max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]">Analytics</a>
+          <a href="pricing.html" class="max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]">Pricing</a>
+        </nav>
+        <div class="actions flex flex-wrap items-center justify-between min-[901px]:justify-end min-[901px]:col-start-3 min-[901px]:row-start-1 min-[901px]:justify-self-end gap-3.5 min-[901px]:gap-5 min-[901px]:max-[1000px]:gap-3 max-[900px]:mt-auto text-[14px] font-semibold">
+          <a href="login.html" class="login text-[#0a1e3d] dark:text-blue-100">Login</a>
+          <a href="signup.html" class="btn btn-black max-[900px]:w-full">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="sub">
+    <section class="section-head price-head max-w-[620px] mx-auto pt-10 sm:pt-16 px-4 sm:px-6 text-center">
+      <p class="badge-pill">Solutions</p>
+      <h1 class="my-4 text-[clamp(2.1rem,4vw,3.625rem)] font-semibold leading-[1.15] tracking-[-0.02em]">Pick the Way <em class="block text-blue-600 dark:text-blue-400">You Post</em></h1>
+      <p class="text-[#4b6484] dark:text-blue-300">Queuora bends to your routine, whether that is one quiet hour a week or a shared calendar for many brands.</p>
+      <div class="btn-row mt-6 flex flex-wrap justify-center gap-3 max-[400px]:[&>.btn]:w-full"><a href="signup.html" class="btn btn-dark">Start Scheduling ↗</a><a href="pricing.html" class="btn btn-soft">View Pricing</a></div>
+    </section>
+
+    <section class="audiences w-full max-w-[1248px] mx-auto pt-14 pb-6 px-4 sm:px-6">
+      <div class="grid-3 max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 lg:gap-6 items-stretch">
+        <article class="audience reveal h-full flex flex-col p-6 border border-blue-100 dark:border-[#1e3a6e] rounded-2xl bg-white dark:bg-[#0d203d] min-w-0" id="creators">
+          <div><span class="badge-pill badge-tint">Creators</span></div>
+          <h3 class="mt-4 mb-2 text-[20px] font-semibold">Keep showing up without living online</h3>
+          <p class="text-[#4b6484] dark:text-blue-300">Record, write and queue in one block of time, then get back to making things.</p>
+          <ul class="grid gap-2 mt-auto pt-4 text-sm"><li>One composer for every channel</li><li>Best-time suggestions</li><li>Ideas and drafts</li></ul>
+        </article>
+        <article class="audience reveal h-full flex flex-col p-6 border border-blue-100 dark:border-[#1e3a6e] rounded-2xl bg-white dark:bg-[#0d203d] min-w-0" id="brands">
+          <div><span class="badge-pill badge-tint">Small Brands</span></div>
+          <h3 class="mt-4 mb-2 text-[20px] font-semibold">Never let the shop page go quiet</h3>
+          <p class="text-[#4b6484] dark:text-blue-300">Line up offers, opening hours and new arrivals before the busy days hit.</p>
+          <ul class="grid gap-2 mt-auto pt-4 text-sm"><li>Visual content calendar</li><li>Reusable media</li><li>Clear weekly reports</li></ul>
+        </article>
+        <article class="audience reveal h-full flex flex-col p-6 border border-blue-100 dark:border-[#1e3a6e] rounded-2xl bg-white dark:bg-[#0d203d] min-w-0" id="agencies">
+          <div><span class="badge-pill badge-tint">Agencies</span></div>
+          <h3 class="mt-4 mb-2 text-[20px] font-semibold">Keep every client's voice separate</h3>
+          <p class="text-[#4b6484] dark:text-blue-300">Draft side by side, get sign-off and hand over a clear record of what went out.</p>
+          <ul class="grid gap-2 mt-auto pt-4 text-sm"><li>Drafts and approvals</li><li>Roles for teammates</li><li>Client-ready analytics</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="split teams max-w-[1248px] mx-auto py-10 sm:py-14 px-4 sm:px-6 pb-14 sm:pb-20 grid grid-cols-1 min-[1101px]:grid-cols-[minmax(0,520px)_minmax(0,624px)] justify-center min-[1101px]:justify-between items-center gap-8 sm:gap-12">
+      <div class="reveal min-w-0">
+        <span class="badge-pill">Solo or Team</span>
+        <h2 class="my-4 sm:my-5 text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold tracking-[-0.02em] leading-[1.2] sm:leading-[52px]">Work Solo or <em class="block text-blue-600 dark:text-blue-400">With Your Team</em></h2>
+        <ul class="accordion mb-5 grid gap-2.5">
+          <li class="open rounded-xl border border-transparent bg-[#eaf2ff] dark:bg-[#0d203d] transition-colors duration-200">
+            <button type="button" class="w-full py-3 px-[18px] text-left text-[15px] font-medium text-[#0f2e63] dark:text-blue-100" aria-expanded="true">Drafts Everyone Can Find</button>
+            <div class="panel"><p class="leading-[21px] text-[#4b6484] dark:text-blue-300">Half-finished ideas live in one shared board, marked with who wrote them and what is still missing before they can go out.</p></div>
+          </li>
+          <li class="rounded-xl border border-transparent bg-[#eaf2ff] dark:bg-[#0d203d] transition-colors duration-200">
+            <button type="button" class="w-full py-3 px-[18px] text-left text-[15px] font-medium text-[#0f2e63] dark:text-blue-100" aria-expanded="false">Approve Before It Goes Live</button>
+            <div class="panel"><p class="leading-[21px] text-[#4b6484] dark:text-blue-300">A teammate can check the wording, the image and the date, so nothing publishes by surprise.</p></div>
+          </li>
+          <li class="rounded-xl border border-transparent bg-[#eaf2ff] dark:bg-[#0d203d] transition-colors duration-200">
+            <button type="button" class="w-full py-3 px-[18px] text-left text-[15px] font-medium text-[#0f2e63] dark:text-blue-100" aria-expanded="false">One Composer, Five Networks</button>
+            <div class="panel"><p class="leading-[21px] text-[#4b6484] dark:text-blue-300">Character counts and previews update as you type, so each version fits where it is going.</p></div>
+          </li>
+        </ul>
+        <a href="features.html" class="btn btn-dark xl:h-[43px] xl:px-[21px] xl:text-[14px]">Take the Tour ↗</a>
+      </div>
+      <div class="visual teams-visual reveal relative rounded-3xl bg-gradient-to-br from-[#dbeafe] to-[#2563eb] dark:from-[#0f2e63] dark:to-[#1d4ed8] p-4 max-sm:flex max-sm:flex-col max-sm:gap-2.5 sm:pt-[34px] sm:px-[38px] sm:pb-[52px] xl:min-h-[420px] xl:pt-[23px] xl:px-[37px] xl:pb-[34px] min-w-0">
+        <div class="ui shot relative w-full rounded-2xl border border-blue-200 dark:border-[#1e3a6e] shadow-[0_18px_36px_rgba(15,46,99,0.14)] xl:max-w-[548px] xl:h-[368px] xl:aspect-auto" role="img" aria-label="Drafts board"><iframe src="drafts.html" title="Drafts board" tabindex="-1" aria-hidden="true" scrolling="no" loading="lazy"></iframe></div>
+        <div class="bubble bubble-1 sm:absolute sm:left-[3%] sm:bottom-[100px] xl:left-8 xl:top-[226px] xl:bottom-auto flex items-center gap-2.5 rounded-full text-xs bg-white dark:bg-[#0d203d] dark:border dark:border-[#1e3a6e] dark:text-white p-2 pr-5 shadow-[0_12px_24px_rgba(15,46,99,0.18)]"><i class="w-[26px] h-[26px] flex-none rounded-full bg-blue-600"></i>Latte reel approved for 9 AM</div>
+        <div class="bubble bubble-2 sm:absolute sm:left-[7%] sm:bottom-[48px] xl:left-8 xl:top-[282px] xl:bottom-auto flex items-center gap-2.5 rounded-full text-xs bg-white dark:bg-[#0d203d] dark:border dark:border-[#1e3a6e] dark:text-white p-2 pr-5 shadow-[0_12px_24px_rgba(15,46,99,0.18)]"><i class="w-[26px] h-[26px] flex-none rounded-full bg-[#0f2e63]"></i>@upasi, the menu post is ready</div>
+        <div class="likes max-sm:order-[-1] max-sm:flex max-sm:justify-end max-sm:gap-4 sm:absolute sm:grid sm:gap-[15px] sm:right-10 sm:top-[240px] text-white text-xs justify-items-center" aria-hidden="true"><span>💬 1.2K</span><span>♥ 4.2K</span></div>
+        <div class="reply sm:absolute sm:left-[3%] sm:bottom-2 xl:left-8 xl:top-[352px] xl:bottom-auto sm:w-[min(280px,80%)] xl:w-[280px] xl:h-[35px] flex items-center gap-2.5 rounded-full text-xs py-2.5 px-[18px] bg-[#0a1e3d]/75 text-white shadow-[0_12px_24px_rgba(15,46,99,0.18)]">Add a note…</div>
+      </div>
+    </section>
+
+    <section class="testimonials bg-white dark:bg-[#091830] py-14 sm:py-18 xl:py-[88px] px-4 sm:px-6">
+      <div class="testimonials-head reveal max-w-[1200px] mx-auto mb-9 xl:mb-11 flex flex-col min-[901px]:flex-row justify-between items-start min-[901px]:items-end gap-4 min-[901px]:gap-8">
+        <div>
+          <span class="badge-pill badge-tint">Customer Stories</span>
+          <h2 class="mt-3.5 text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold tracking-[-0.02em] leading-[1.2] sm:leading-[52px]">One Workspace, <em class="block text-blue-600 dark:text-blue-400">Built for Every Team</em></h2>
+        </div>
+        <p class="max-w-[380px] text-[15px] leading-[23px] text-[#4b6484] dark:text-blue-300">How local businesses, independent creators, and studios schedule their week with Queuora.</p>
+      </div>
+      <div class="grid-3 max-w-[1200px] mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 lg:gap-6 items-stretch">
+        <figure class="quote reveal h-full flex flex-col bg-[#f5f9ff] dark:bg-[#0d203d] border border-blue-100 dark:border-[#1e3a6e] rounded-[20px] p-7">
+          <div class="stars text-blue-600 dark:text-blue-400 text-[15px] tracking-[2px]" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="my-4 xl:my-5 leading-[25px]">“We photograph the week's specials on Monday morning, write five captions in one sitting, and let the queue publish every day at 8 AM.”</blockquote>
+          <figcaption class="mt-auto flex items-center gap-3 text-xs text-[#4b6484] dark:text-blue-300"><img src="assets/images/testimonial-owner.jpg" alt="Ananya Rao, Café Owner" width="48" height="48" loading="lazy" class="w-12 h-12 flex-none rounded-full object-cover ring-2 ring-blue-200 dark:ring-[#1e3a6e]"><span><b class="block text-sm text-[#0a1e3d] dark:text-white">Ananya Rao</b>Owner, Roast &amp; Co. Café</span></figcaption>
+        </figure>
+        <figure class="quote reveal h-full flex flex-col bg-[#f5f9ff] dark:bg-[#0d203d] border border-blue-100 dark:border-[#1e3a6e] rounded-[20px] p-7">
+          <div class="stars text-blue-600 dark:text-blue-400 text-[15px] tracking-[2px]" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="my-4 xl:my-5 leading-[25px]">“I check which posts drove saves and replies each Friday, then map out next week's content in under an hour.”</blockquote>
+          <figcaption class="mt-auto flex items-center gap-3 text-xs text-[#4b6484] dark:text-blue-300"><img src="assets/images/testimonial-creator.jpg" alt="Karan Mehta, Independent Creator" width="48" height="48" loading="lazy" class="w-12 h-12 flex-none rounded-full object-cover ring-2 ring-blue-200 dark:ring-[#1e3a6e]"><span><b class="block text-sm text-[#0a1e3d] dark:text-white">Karan Mehta</b>Independent Creator</span></figcaption>
+        </figure>
+        <figure class="quote reveal h-full flex flex-col bg-[#f5f9ff] dark:bg-[#0d203d] border border-blue-100 dark:border-[#1e3a6e] rounded-[20px] p-7">
+          <div class="stars text-blue-600 dark:text-blue-400 text-[15px] tracking-[2px]" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="my-4 xl:my-5 leading-[25px]">“Keeping each client's drafts separate with clear approval sign-off cut our back-and-forth emails in half.”</blockquote>
+          <figcaption class="mt-auto flex items-center gap-3 text-xs text-[#4b6484] dark:text-blue-300"><img src="assets/images/testimonial-studio.jpg" alt="Meera Nair, Studio Director" width="48" height="48" loading="lazy" class="w-12 h-12 flex-none rounded-full object-cover ring-2 ring-blue-200 dark:ring-[#1e3a6e]"><span><b class="block text-sm text-[#0a1e3d] dark:text-white">Meera Nair</b>Director, Northline Studio</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <div class="price-wrap closing w-full max-w-[1248px] mx-auto px-4 sm:px-6 pb-8">
+    <section class="cta reveal max-w-[1200px] mx-auto rounded-[28px] bg-[#0f2e63] text-white text-center py-14 xl:py-[72px] px-6 xl:min-h-[366px]" id="cta">
+      <h2 class="text-[clamp(1.8rem,3.6vw,2.75rem)] font-semibold tracking-[-0.02em] leading-[1.2] sm:leading-[52px]">Ready to Fill Your <em class="block text-blue-300">Posting Calendar?</em></h2>
+      <p class="my-5 mb-7 text-[17px] leading-[21px] text-blue-100">Connect a channel, queue your first post and see the week take shape. Paid plans start with 14 free days.</p>
+      <div class="btn-row flex flex-wrap justify-center gap-3 max-[400px]:[&>.btn]:w-full">
+        <a href="signup.html" class="btn btn-lime xl:h-[46px]">Start Scheduling ↗</a>
+        <a href="pricing.html" class="btn btn-outline xl:h-[49px]">View Pricing</a>
+      </div>
+    </section>
+    <footer class="site-footer max-w-[1200px] mx-auto mt-6 xl:mt-7 rounded-[28px] bg-[#081b3b] text-blue-200 py-9 px-6 sm:px-16 sm:pt-14 sm:pb-8 xl:pt-16 xl:pb-9 text-sm">
+      <div class="footer-cols grid grid-cols-1 min-[401px]:grid-cols-2 min-[641px]:grid-cols-3 min-[901px]:grid-cols-[minmax(0,3fr)_repeat(3,minmax(0,1fr))] gap-6 sm:gap-8">
+        <div class="footer-brand min-[641px]:max-[900px]:col-span-full">
+          <a href="index.html" class="brand inline-flex items-center gap-2.5 text-[22px] font-bold tracking-[-0.5px] text-white mb-4"><svg class="mark-svg flex-none" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-300">ora</em></span></a>
+          <p class="max-w-[290px] leading-[22px]">Write once, schedule across your channels, and track results from one workspace.</p>
+        </div>
+        <div>
+          <h4 class="text-white text-sm font-semibold mb-3">Product</h4>
+          <a class="block mb-2.5 hover:text-blue-300" href="features.html#planning">Calendar Planning</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="features.html#scheduling">Queue Publishing</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="social-analytics.html">Performance Reports</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="pricing.html">Pricing</a>
+        </div>
+        <div>
+          <h4 class="text-white text-sm font-semibold mb-3">Solutions</h4>
+          <a class="block mb-2.5 hover:text-blue-300" href="solutions.html#creators">Creators</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="solutions.html#brands">Small Brands</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="solutions.html#agencies">Agencies</a>
+        </div>
+        <div>
+          <h4 class="text-white text-sm font-semibold mb-3">Company</h4>
+          <a class="block mb-2.5 hover:text-blue-300" href="index.html#about">About Us</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="index.html#testimonials">Customers</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="privacy.html">Privacy &amp; Terms</a>
+        </div>
+      </div>
+      <div class="footer-bottom flex flex-wrap justify-between gap-2 mt-10 xl:mt-11 pt-6 border-t border-white/10 text-xs text-blue-300">
+        <span>© 2026 Queuora. All rights reserved.</span>
+        <span>Made for people who post</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

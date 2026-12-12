@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type styles – Queuora</title>
+<link rel="stylesheet" href="assets/css/tailwind.css">
+</head>
+<body class="h-dvh flex flex-col text-[13px] bg-[#f5f9ff] text-[#0a1e3d]">
+<header class="px-3 py-2.5 flex flex-wrap gap-1.5 items-center border-b border-blue-100 bg-white">
+  <button class="font-semibold text-[13px] py-1.5 px-3 border border-blue-200 rounded-full bg-white text-[#0f2e63] aria-pressed:bg-blue-700 aria-pressed:border-blue-700 aria-pressed:text-white" data-style="now" aria-pressed="false">Current</button>
+  <button class="font-semibold text-[13px] py-1.5 px-3 border border-blue-200 rounded-full bg-white text-[#0f2e63] aria-pressed:bg-blue-700 aria-pressed:border-blue-700 aria-pressed:text-white" data-style="a" aria-pressed="true">A. Editorial</button>
+  <button class="font-semibold text-[13px] py-1.5 px-3 border border-blue-200 rounded-full bg-white text-[#0f2e63] aria-pressed:bg-blue-700 aria-pressed:border-blue-700 aria-pressed:text-white" data-style="b" aria-pressed="false">B. Couture</button>
+  <button class="font-semibold text-[13px] py-1.5 px-3 border border-blue-200 rounded-full bg-white text-[#0f2e63] aria-pressed:bg-blue-700 aria-pressed:border-blue-700 aria-pressed:text-white" data-style="c" aria-pressed="false">C. Atelier</button>
+  <span class="flex-1"></span>
+  <button class="font-semibold text-[13px] py-1.5 px-3 border border-blue-200 rounded-full bg-white text-[#0f2e63] aria-pressed:bg-blue-700 aria-pressed:border-blue-700 aria-pressed:text-white" data-page="index.html" aria-pressed="true">Home</button>
+  <button class="font-semibold text-[13px] py-1.5 px-3 border border-blue-200 rounded-full bg-white text-[#0f2e63] aria-pressed:bg-blue-700 aria-pressed:border-blue-700 aria-pressed:text-white" data-page="dashboard.html" aria-pressed="false">Dashboard</button>
+  <p class="w-full text-[#4b6484]" id="about"></p>
+</header>
+<iframe class="flex-1 w-full border-0 bg-white" id="view" src="index.html" title="Page preview"></iframe>
+<script>
+const head = 'h1, h2, h3, h4, h1 *, h2 *, h3 *, h4 *';
+const accent = 'h1 em, h2 em, .word em, .hero h1 em';
+const ui = '.btn, .btn *, .hbtn, .hbtn *, .site-header .nav > a, .site-header .nav > a *, .dd-btn, .dd-btn *, .seg button';
+const make = (body, title, t) => `
+  body, body * { font-family: ${body} !important; }
+  body { font-weight: ${t.text}; }
+  ${head}, .logo .word, .brand .word { font-family: ${title} !important; font-weight: ${t.head} !important; letter-spacing: ${t.track} !important; }
+  ${accent} { font-family: ${t.accent || title} !important; font-style: italic !important; font-weight: ${t.accentWeight} !important; }
+  ${ui} { font-weight: ${t.button} !important; letter-spacing: ${t.ui} !important; ${t.caps ? 'text-transform: uppercase; font-size: 12px !important;' : ''} }
+  b, strong, th { font-weight: ${t.strong} !important; }
+  ${t.extra || ''}`;
+
+const styles = {
+  now: { css: '', note: 'What you have now: Inter, with Playfair Display italics.' },
+  a: {
+    font: 'Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Figtree:wght@300..700',
+    css: make('"Figtree", sans-serif', '"Fraunces", serif', { text: 400, head: 500, track: '-0.015em', accentWeight: 300, button: 600, ui: '0', strong: 600 }),
+    note: 'Like a well-made magazine: soft serif headings, light italic accents, friendly clean text.'
+  },
+  b: {
+    font: 'Cormorant+Garamond:ital,wght@0,400..700;1,400..700&family=Jost:wght@300..600',
+    css: make('"Jost", sans-serif', '"Cormorant Garamond", serif', { text: 400, head: 600, track: '0', accentWeight: 500, button: 500, ui: '0.09em', caps: true, strong: 500, extra: 'h1 { font-size: 1.12em; } .content h1, .top h1 { font-size: 26px !important; }' }),
+    note: 'Quiet luxury: tall fine serif headings, airy text, spaced capital buttons and menu.'
+  },
+  c: {
+    font: 'Manrope:wght@300..700&family=Instrument+Serif:ital@0;1',
+    css: make('"Manrope", sans-serif', '"Manrope", sans-serif', { text: 400, head: 300, track: '-0.035em', accent: '"Instrument Serif", serif', accentWeight: 400, button: 600, ui: '0', strong: 600, extra: 'h1 em, h2 em { font-size: 1.14em; letter-spacing: 0 !important; }' }),
+    note: 'Modern and refined: thin large headings set against elegant italic words.'
+  }
+};
+
+const view = document.getElementById('view');
+let chosen = 'a';
+
+function paint(frame) {
+  const doc = frame.contentDocument;
+  if (!doc || !doc.head) return;
+  const style = styles[chosen];
+  doc.getElementById('try-font')?.remove();
+  doc.getElementById('try-css')?.remove();
+  if (style.font) {
+    const link = Object.assign(doc.createElement('link'), { id: 'try-font', rel: 'stylesheet', href: `https://fonts.googleapis.com/css2?family=${style.font}&display=swap` });
+    const css = Object.assign(doc.createElement('style'), { id: 'try-css', textContent: style.css });
+    doc.head.append(link, css);
+  }
+  doc.querySelectorAll('iframe').forEach((inner) => {
+    inner.onload = () => paint(inner);
+    paint(inner);
+  });
+}
+
+const press = (name, value) => document.querySelectorAll(`[data-${name}]`).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset[name] === value)));
+view.addEventListener('load', () => paint(view));
+document.querySelectorAll('[data-style]').forEach((button) => button.addEventListener('click', () => {
+  chosen = button.dataset.style;
+  press('style', chosen);
+  document.getElementById('about').textContent = styles[chosen].note;
+  paint(view);
+}));
+document.querySelectorAll('[data-page]').forEach((button) => button.addEventListener('click', () => {
+  press('page', button.dataset.page);
+  view.src = button.dataset.page;
+}));
+document.getElementById('about').textContent = styles[chosen].note;
+paint(view);
+</script>
+</body>
+</html>

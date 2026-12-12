@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing – Queuora</title>
+  <meta name="description" content="Queuora plans and pricing.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f2e63'/%3E%3Cg class='q-ink' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='15' r='8' stroke-width='3'/%3E%3Cpath d='M15 11v4.3l2.8 1.6' stroke-width='2'/%3E%3C/g%3E%3Cpath class='q-tail' d='M20.6 20.6l5 5' fill='none' stroke='%2360a5fa' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+
+  <header class="site-header sticky top-0 z-20 bg-white dark:bg-[#091830] transition-shadow duration-200">
+    <div class="header-inner min-h-[68px] min-[901px]:min-h-[84px] mx-auto px-4 sm:px-6 xl:px-20 flex min-[901px]:grid min-[901px]:grid-cols-[1fr_auto_1fr] min-[901px]:max-[1000px]:grid-cols-[auto_1fr_auto] items-center justify-between">
+      <a href="index.html" class="brand inline-flex items-center gap-2.5 text-[22px] font-bold tracking-[-0.5px] text-[#0a1e3d] dark:text-white"><svg class="mark-svg flex-none" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-600 dark:text-blue-400">ora</em></span></a>
+      <button class="menu-toggle hidden max-[900px]:block w-10 h-10" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span class="block w-[22px] h-0.5 my-[5px] mx-auto bg-[#0a1e3d] dark:bg-white transition-all duration-200"></span>
+        <span class="block w-[22px] h-0.5 my-[5px] mx-auto bg-[#0a1e3d] dark:bg-white transition-all duration-200"></span>
+        <span class="block w-[22px] h-0.5 my-[5px] mx-auto bg-[#0a1e3d] dark:bg-white transition-all duration-200"></span>
+      </button>
+      <div class="menu flex-1 flex items-center min-[901px]:contents" id="menu">
+        <nav class="nav flex min-[901px]:flex-row flex-col min-[901px]:items-center items-stretch min-[901px]:gap-5 xl:gap-8 min-[901px]:max-[1000px]:gap-3.5 min-[901px]:col-start-2 min-[901px]:row-start-1 min-[901px]:justify-self-center xl:relative xl:-left-2.5 min-[1280px]:left-[-16.5px] text-[18px] min-[901px]:text-[15px] leading-[18px] text-[#365075] dark:text-blue-100" aria-label="Main">
+          <a href="index.html" class="max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]">Home</a>
+          <div class="dd"><button type="button" class="dd-btn cursor-pointer whitespace-nowrap max-[900px]:flex max-[900px]:w-full max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px] text-[#365075] dark:text-blue-100 leading-[18px]" aria-expanded="false">Features ▾</button><ul class="dd-list"><li><a href="features.html">All features</a></li><li><a href="features.html#planning">Calendar planning</a></li><li><a href="features.html#scheduling">Queue publishing</a></li><li><a href="social-analytics.html">Analytics reports</a></li><li><a href="solutions.html">Team workflow</a></li></ul></div>
+          <a href="solutions.html" class="max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]">Solutions</a>
+          <a href="social-analytics.html" class="max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]">Analytics</a>
+          <a href="pricing.html" class="active max-[900px]:flex max-[900px]:items-center max-[900px]:justify-between max-[900px]:py-[15px]" aria-current="page">Pricing</a>
+        </nav>
+        <div class="actions flex flex-wrap items-center justify-between min-[901px]:justify-end min-[901px]:col-start-3 min-[901px]:row-start-1 min-[901px]:justify-self-end gap-3.5 min-[901px]:gap-5 min-[901px]:max-[1000px]:gap-3 max-[900px]:mt-auto text-[14px] font-semibold">
+          <a href="login.html" class="login text-[#0a1e3d] dark:text-blue-100">Login</a>
+          <a href="signup.html" class="btn btn-black max-[900px]:w-full">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pricing pb-8">
+    <section class="section-head price-head max-w-[620px] mx-auto pt-10 sm:pt-16 px-4 sm:px-6 mb-10 text-center">
+      <p class="badge-pill">Pricing</p>
+      <h1 class="my-4 text-[clamp(2.1rem,4vw,3.625rem)] font-semibold leading-[1.15] tracking-[-0.02em]">Start free, <em class="block text-blue-600 dark:text-blue-400">pay per channel</em></h1>
+      <p class="max-w-[580px] mx-auto text-[#4b6484] dark:text-blue-300">Three channels cost nothing. Upgrade a channel when your queue outgrows the free limit, and try paid plans for 14 days first.</p>
+      <div class="billing flex w-max max-w-full mx-auto mt-6 p-1 gap-1 border border-blue-200 dark:border-[#1e3a6e] rounded-full bg-white dark:bg-[#0d203d]">
+        <button type="button" class="rounded-full py-2 sm:py-2.5 px-3.5 sm:px-[18px] text-[13px] sm:text-[14px] font-semibold text-[#4b6484] dark:text-blue-300" data-period="monthly">Monthly</button>
+        <button type="button" class="on rounded-full py-2 sm:py-2.5 px-3.5 sm:px-[18px] text-[13px] sm:text-[14px] font-semibold text-[#4b6484] dark:text-blue-300" data-period="yearly">Yearly · Save 20%</button>
+      </div>
+    </section>
+
+    <section class="price-wrap w-full max-w-[1248px] mx-auto px-4 sm:px-6">
+      <div class="plans grid grid-cols-1 min-[901px]:grid-cols-3 gap-6">
+        <article class="card price flex flex-col gap-3.5 p-7 rounded-[20px]">
+          <h3 class="flex justify-between items-center text-[20px] font-semibold">Free</h3>
+          <p class="text-[#4b6484] dark:text-blue-300">For finding your posting rhythm.</p>
+          <p class="amt text-[40px] font-bold">$0 <small class="text-sm font-normal">forever</small></p>
+          <a class="btn btn-soft" href="signup.html">Get started</a>
+          <ul class="grid gap-2.5 pt-1.5 text-sm"><li>3 social channels</li><li>10 scheduled posts per channel</li><li>Idea board</li><li>Basic analytics</li><li>One-click duplicate</li></ul>
+        </article>
+        <article class="card price hot flex flex-col gap-3.5 p-7 rounded-[20px] !bg-[#0f2e63] !text-white !border-[#0f2e63]">
+          <h3 class="flex justify-between items-center text-[20px] font-semibold">Essentials <span class="popular py-1 px-2.5 rounded-full bg-blue-100 text-[#0f2e63] text-xs font-semibold">Most popular</span></h3>
+          <p class="text-blue-100">For people who publish every week.</p>
+          <p class="amt text-[40px] font-bold text-white"><span data-monthly="$6" data-yearly="$5">$5</span> <small class="text-sm font-normal text-blue-100">/ channel / month</small></p>
+          <a class="btn btn-lime" href="signup.html">Start 14-day free trial</a>
+          <ul class="grid gap-2.5 pt-1.5 text-sm"><li>Everything in Free</li><li>Unlimited scheduled posts</li><li>Visual content calendar</li><li>Advanced analytics &amp; reports</li><li>First comment &amp; hashtag manager</li><li>Engagement inbox</li><li>Help by email</li></ul>
+        </article>
+        <article class="card price flex flex-col gap-3.5 p-7 rounded-[20px]">
+          <h3 class="flex justify-between items-center text-[20px] font-semibold">Team</h3>
+          <p class="text-[#4b6484] dark:text-blue-300">For groups who review before posting.</p>
+          <p class="amt text-[40px] font-bold"><span data-monthly="$12" data-yearly="$10">$10</span> <small class="text-sm font-normal">/ channel / month</small></p>
+          <a class="btn btn-dark" href="signup.html">Start 14-day free trial</a>
+          <ul class="grid gap-2.5 pt-1.5 text-sm"><li>Everything in Essentials</li><li>Unlimited team members</li><li>Drafts &amp; approval flows</li><li>Access levels &amp; roles</li><li>Brand asset library</li><li>Priority support</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="price-wrap compare-section w-full max-w-[1248px] mx-auto px-4 sm:px-6 pt-18">
+      <h2 class="mb-7 text-center text-[clamp(1.8rem,3vw,2.75rem)] font-semibold tracking-[-0.02em]">What each plan includes</h2>
+      <div class="card compare overflow-x-auto rounded-[20px] !p-0">
+        <table class="w-full min-w-[560px] border-collapse text-sm">
+          <thead><tr><th class="py-4 px-5 text-left border-b border-blue-100 dark:border-[#1e3a6e]">Features</th><th class="py-4 px-5 text-left border-b border-blue-100 dark:border-[#1e3a6e]">Free</th><th class="py-4 px-5 text-left border-b border-blue-100 dark:border-[#1e3a6e]">Essentials</th><th class="py-4 px-5 text-left border-b border-blue-100 dark:border-[#1e3a6e]">Team</th></tr></thead>
+          <tbody>
+            <tr><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Connected channels</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Up to 3</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Unlimited</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Unlimited</td></tr>
+            <tr><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Scheduled posts</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">10 / channel</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Unlimited</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Unlimited</td></tr>
+            <tr><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Content calendar</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Week view</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">✓</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">✓</td></tr>
+            <tr><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Analytics history</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">30 days</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">1 year</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Unlimited</td></tr>
+            <tr><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Engagement inbox</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">—</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">✓</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">✓</td></tr>
+            <tr><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Team members</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">1</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">1</td><td class="py-4 px-5 border-b border-blue-100 dark:border-[#1e3a6e]">Unlimited</td></tr>
+            <tr><td class="py-4 px-5">Approval workflows</td><td class="py-4 px-5">—</td><td class="py-4 px-5">—</td><td class="py-4 px-5">✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="price-wrap faq-section w-full max-w-[1248px] mx-auto px-4 sm:px-6 pt-18">
+      <h2 class="mb-7 text-center text-[clamp(1.8rem,3vw,2.75rem)] font-semibold tracking-[-0.02em]">Good things to know</h2>
+      <div class="faq grid gap-3 max-w-[800px] mx-auto">
+        <details class="py-[18px] px-[22px] border border-blue-100 dark:border-[#1e3a6e] rounded-[14px] bg-white dark:bg-[#0d203d]" open><summary class="flex justify-between font-semibold cursor-pointer list-none">Do I need a card for the trial?</summary><p class="mt-2.5 text-[#4b6484] dark:text-blue-300">No. Essentials and Team open fully for 14 days, and nothing is charged unless you choose a plan.</p></details>
+        <details class="py-[18px] px-[22px] border border-blue-100 dark:border-[#1e3a6e] rounded-[14px] bg-white dark:bg-[#0d203d]"><summary class="flex justify-between font-semibold cursor-pointer list-none">Is one Instagram account one channel?</summary><p class="mt-2.5 text-[#4b6484] dark:text-blue-300">Yes. Every profile or page you connect counts once, whichever network it is on.</p></details>
+        <details class="py-[18px] px-[22px] border border-blue-100 dark:border-[#1e3a6e] rounded-[14px] bg-white dark:bg-[#0d203d]"><summary class="flex justify-between font-semibold cursor-pointer list-none">What if my posting slows down?</summary><p class="mt-2.5 text-[#4b6484] dark:text-blue-300">Move to a smaller plan whenever you like. Your drafts stay where they are.</p></details>
+        <details class="py-[18px] px-[22px] border border-blue-100 dark:border-[#1e3a6e] rounded-[14px] bg-white dark:bg-[#0d203d]"><summary class="flex justify-between font-semibold cursor-pointer list-none">Do charities and students get a lower price?</summary><p class="mt-2.5 text-[#4b6484] dark:text-blue-300">Write to us about your group or course and we will look at it with you.</p></details>
+        <details class="py-[18px] px-[22px] border border-blue-100 dark:border-[#1e3a6e] rounded-[14px] bg-white dark:bg-[#0d203d]"><summary class="flex justify-between font-semibold cursor-pointer list-none">What happens to queued posts after a trial?</summary><p class="mt-2.5 text-[#4b6484] dark:text-blue-300">Choose a plan to keep them all, or stay on Free and keep posting within its limits.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <div class="price-wrap closing w-full max-w-[1248px] mx-auto px-4 sm:px-6 pb-8">
+    <footer class="site-footer max-w-[1200px] mx-auto mt-6 xl:mt-7 rounded-[28px] bg-[#081b3b] text-blue-200 py-9 px-6 sm:px-16 sm:pt-14 sm:pb-8 xl:pt-16 xl:pb-9 text-sm">
+      <div class="footer-cols grid grid-cols-1 min-[401px]:grid-cols-2 min-[641px]:grid-cols-3 min-[901px]:grid-cols-[minmax(0,3fr)_repeat(3,minmax(0,1fr))] gap-6 sm:gap-8">
+        <div class="footer-brand min-[641px]:max-[900px]:col-span-full">
+          <a href="index.html" class="brand inline-flex items-center gap-2.5 text-[22px] font-bold tracking-[-0.5px] text-white mb-4"><svg class="mark-svg flex-none" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-300">ora</em></span></a>
+          <p class="max-w-[290px] leading-[22px]">Write once, schedule across your channels, and track results from one workspace.</p>
+        </div>
+        <div>
+          <h4 class="text-white text-sm font-semibold mb-3">Product</h4>
+          <a class="block mb-2.5 hover:text-blue-300" href="features.html#planning">Calendar Planning</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="features.html#scheduling">Queue Publishing</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="social-analytics.html">Performance Reports</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="pricing.html">Pricing</a>
+        </div>
+        <div>
+          <h4 class="text-white text-sm font-semibold mb-3">Solutions</h4>
+          <a class="block mb-2.5 hover:text-blue-300" href="solutions.html#creators">Creators</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="solutions.html#brands">Small Brands</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="solutions.html#agencies">Agencies</a>
+        </div>
+        <div>
+          <h4 class="text-white text-sm font-semibold mb-3">Company</h4>
+          <a class="block mb-2.5 hover:text-blue-300" href="index.html#about">About Us</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="index.html#testimonials">Customers</a>
+          <a class="block mb-2.5 hover:text-blue-300" href="privacy.html">Privacy &amp; Terms</a>
+        </div>
+      </div>
+      <div class="footer-bottom flex flex-wrap justify-between gap-2 mt-10 xl:mt-11 pt-6 border-t border-white/10 text-xs text-blue-300">
+        <span>© 2026 Queuora. All rights reserved.</span>
+        <span>Made for people who post</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

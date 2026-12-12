@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – Queuora</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f2e63'/%3E%3Cg class='q-ink' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='15' r='8' stroke-width='3'/%3E%3Cpath d='M15 11v4.3l2.8 1.6' stroke-width='2'/%3E%3C/g%3E%3Cpath class='q-tail' d='M20.6 20.6l5 5' fill='none' stroke='%2360a5fa' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+<div class="app grid grid-cols-1 min-[901px]:grid-cols-[256px_minmax(0,1fr)] min-h-screen text-[14px] text-[#365075] dark:text-blue-100">
+  <aside class="side sticky top-0 h-screen overflow-y-auto bg-white dark:bg-[#0d203d] border-r border-blue-100 dark:border-[#1e3a6e] py-5 px-4 flex flex-col gap-1">
+    <a class="logo inline-flex items-center gap-2.5 font-bold text-[20px] tracking-[-0.4px] text-[#0a1e3d] dark:text-white leading-6 px-2 pt-1 pb-[18px]" href="dashboard.html"><svg class="mark-svg flex-none w-[30px] h-[30px]" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-600 dark:text-blue-400">ora</em></span></a>
+    <a class="btn btn-primary btn-block !h-[46px] flex-none text-[14px] font-bold" href="create-post.html">+ Create post</a>
+    <nav class="flex flex-col gap-0.5 pt-4 pb-2"><a href="dashboard.html" class="on" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Dashboard</a><a href="create-post.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Create post</a><a href="queue.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>Queue</a><a href="calendar.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Calendar</a><a href="drafts.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg>Drafts</a><a href="analytics.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V7M17 17v-8"/></svg>Analytics</a><a href="settings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 5v4M8 15v4"/></svg>Settings</a></nav>
+    <h4 class="text-[11px] tracking-[1.2px] font-bold text-[#4b6484] dark:text-blue-300 px-2">CHANNELS</h4>
+    <ul class="chs flex flex-col gap-0.5 pt-0.5"><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch ig">IG</i>upasi.studio<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">12</em></li><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch li">in</i>Upasi Studio Co.<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">8</em></li><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch xx">X</i>@upasistudio<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">5</em></li><li class="flex items-center gap-2.5 h-[38px] px-2 text-[13px]"><i class="ch fb">f</i>Upasi Studio Café<em class="ml-auto not-italic text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">3</em></li></ul>
+    <div class="plan mt-auto border border-blue-200 dark:border-[#254b8c] bg-[#eaf2ff] dark:bg-[#0a1a33] rounded-[14px] p-4 text-xs"><b class="text-sm text-[#0a1e3d] dark:text-white">Free plan</b><p>3 of 3 channels · 24 of 30 posts</p><div class="bar h-1.5 rounded-full bg-blue-100 dark:bg-[#1e3a6e] my-2 overflow-hidden"><i style="--w:80%"></i></div><a class="text-blue-700 dark:text-blue-400 font-semibold text-[13px]" href="pricing.html">Upgrade to Essentials →</a></div>
+  </aside>
+  <div class="scrim hidden"></div>
+  <div class="min-w-0">
+    <header class="top sticky top-0 z-10 h-[68px] flex items-center gap-2 sm:gap-3 px-3 sm:px-8 bg-white dark:bg-[#0d203d] border-b border-blue-100 dark:border-[#1e3a6e]">
+      <button type="button" class="icon-btn menu-btn w-[38px] h-[38px] rounded-full border border-blue-200 dark:border-[#254b8c] bg-white dark:bg-[#0d203d] text-[#4b6484] dark:text-blue-300 grid min-[901px]:hidden place-items-center flex-none" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <h1 class="text-[17px] sm:text-[20px] font-bold mr-auto min-w-0 truncate text-[#0a1e3d] dark:text-white">Dashboard</h1>
+      <label class="search hidden min-[1201px]:flex items-center gap-2 w-[clamp(180px,20vw,280px)] h-10 px-3 rounded-[10px] bg-[#eaf2ff] dark:bg-[#0a1a33] text-[#4b6484] dark:text-blue-300"><svg class="!w-6 !h-6" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input class="border-0 bg-transparent w-full min-w-0 outline-0 text-sm" placeholder="Search posts…" aria-label="Search posts"><kbd class="bg-white dark:bg-[#0d203d] border border-blue-100 dark:border-[#1e3a6e] rounded-[5px] py-px px-1.5 font-semibold text-[11px] leading-[13px] text-[#4b6484] dark:text-blue-300 whitespace-nowrap">⌘K</kbd></label>
+      <div class="dd"><button type="button" class="pill dd-btn hidden sm:inline-flex items-center gap-2 h-10 pl-2 pr-2.5 border border-blue-200 dark:border-[#254b8c] bg-white dark:bg-[#0d203d] text-[#0a1e3d] dark:text-white rounded-full font-semibold text-[13px]" aria-expanded="false"><span class="stack flex"><i class="ch ig">IG</i><i class="ch li">in</i><i class="ch xx">X</i></span><span class="pill-label">All channels</span><svg class="chev !w-6 !h-6 text-[#4b6484] dark:text-blue-300" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><ul class="dd-list right"><li><button type="button" data-filter="">All channels</button></li><li><button type="button" data-filter="ig"><i class="ch ig">IG</i>upasi.studio</button></li><li><button type="button" data-filter="li"><i class="ch li">in</i>Upasi Studio Co.</button></li><li><button type="button" data-filter="xx"><i class="ch xx">X</i>@upasistudio</button></li><li><button type="button" data-filter="fb"><i class="ch fb">f</i>Upasi Studio Café</button></li></ul></div>
+      <button type="button" class="icon-btn w-[38px] h-[38px] rounded-full border border-blue-200 dark:border-[#254b8c] bg-white dark:bg-[#0d203d] text-[#4b6484] dark:text-blue-300 grid place-items-center flex-none" aria-label="Notifications" data-toast="Couldn't publish to Facebook. Page token expired." data-type="err"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 21h4"/></svg></button>
+      <div class="dd"><button type="button" class="who dd-btn flex items-center gap-1.5 cursor-pointer" aria-expanded="false" aria-label="Account"><span class="avatar w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gradient-to-br from-blue-600 to-[#0f2e63] text-white grid place-items-center font-bold text-[13px] flex-none">US</span><svg class="chev !w-6 !h-6 text-[#4b6484] dark:text-blue-300 max-sm:hidden" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></button><ul class="dd-list right"><li><a href="settings.html#profile">Profile</a></li><li><a href="settings.html#billing">Billing</a></li><li><a href="index.html">View website</a></li><li><a href="index.html">Log out</a></li></ul></div>
+    </header>
+    <main class="content p-4 sm:p-8 flex flex-col gap-6">
+      <div class="row between wrapf greet flex items-center justify-between flex-wrap gap-3">
+        <div><h2 class="text-[28px] font-semibold text-[#0a1e3d] dark:text-white leading-[1.2] tracking-[-0.01em]">Good morning, <em class="text-blue-600 dark:text-blue-400">Upasi</em></h2><p class="muted text-[#4b6484] dark:text-blue-300">6 posts are lined up this week, and Thursday still has room.</p></div>
+        <div class="row flex items-center gap-3"><a class="btn btn-ghost" href="calendar.html">View calendar</a><a class="btn btn-primary" href="create-post.html">+ New post</a></div>
+      </div>
+
+      <section class="stats grid grid-cols-1 sm:grid-cols-2 min-[1201px]:grid-cols-4 gap-5">
+        <article class="card stat !p-5"><span class="muted text-[#4b6484] dark:text-blue-300">Scheduled</span><strong class="block text-[32px] text-[#0a1e3d] dark:text-white">18</strong><div class="row between flex items-center justify-between flex-wrap gap-2"><span class="badge up">+4 this week</span><svg class="spark w-[100px] h-9 text-blue-700 dark:text-blue-400 fill-none stroke-current stroke-[1.7]" viewBox="0 0 100 36" aria-hidden="true"><path d="M0 34l12-7 11 2 12-10 12 4 12-11 12 2 12-10 17-4"/></svg></div></article>
+        <article class="card stat !p-5"><span class="muted text-[#4b6484] dark:text-blue-300">Drafts</span><strong class="block text-[32px] text-[#0a1e3d] dark:text-white">7</strong><div class="row between flex items-center justify-between flex-wrap gap-2"><span class="badge warn">2 need images</span><svg class="spark w-[100px] h-9 text-blue-700 dark:text-blue-400 fill-none stroke-current stroke-[1.7]" viewBox="0 0 100 36" aria-hidden="true"><path d="M0 34l12-7 11 2 12-10 12 4 12-11 12 2 12-10 17-4"/></svg></div></article>
+        <article class="card stat !p-5"><span class="muted text-[#4b6484] dark:text-blue-300">Sent this week</span><strong class="block text-[32px] text-[#0a1e3d] dark:text-white">12</strong><div class="row between flex items-center justify-between flex-wrap gap-2"><span class="badge up">+3 vs last week</span><svg class="spark w-[100px] h-9 text-blue-700 dark:text-blue-400 fill-none stroke-current stroke-[1.7]" viewBox="0 0 100 36" aria-hidden="true"><path d="M0 34l12-7 11 2 12-10 12 4 12-11 12 2 12-10 17-4"/></svg></div></article>
+        <article class="card stat !p-5"><span class="muted text-[#4b6484] dark:text-blue-300">Total reach</span><strong class="block text-[32px] text-[#0a1e3d] dark:text-white">48.2k</strong><div class="row between flex items-center justify-between flex-wrap gap-2"><span class="badge up">+12.4%</span><svg class="spark w-[100px] h-9 text-blue-700 dark:text-blue-400 fill-none stroke-current stroke-[1.7]" viewBox="0 0 100 36" aria-hidden="true"><path d="M0 34l12-7 11 2 12-10 12 4 12-11 12 2 12-10 17-4"/></svg></div></article>
+      </section>
+
+      <div class="cols grid grid-cols-1 min-[1201px]:grid-cols-[minmax(0,1fr)_340px] gap-5 items-start">
+        <section class="card min-w-0">
+          <div class="row between flex items-center justify-between gap-3"><h3 class="font-semibold text-[#0a1e3d] dark:text-white">Up next</h3><a class="btn-link" href="queue.html">View queue →</a></div>
+          <ul class="up">
+            <li class="flex items-center flex-wrap sm:flex-nowrap gap-2 sm:gap-4 py-3.5 border-b border-blue-100 dark:border-[#1e3a6e]"><span class="when w-[76px] text-xs text-[#4b6484] dark:text-blue-300 flex-none"><b class="block text-[#0a1e3d] dark:text-white">Today</b>10:30 AM</span><i class="ch ig">IG</i><p class="flex-1 min-w-0 max-sm:basis-full max-sm:order-3">Monsoon blend returns tomorrow. Cocoa, jaggery and free delivery.</p><span class="badge">Scheduled</span></li>
+            <li class="flex items-center flex-wrap sm:flex-nowrap gap-2 sm:gap-4 py-3.5 border-b border-blue-100 dark:border-[#1e3a6e]"><span class="when w-[76px] text-xs text-[#4b6484] dark:text-blue-300 flex-none"><b class="block text-[#0a1e3d] dark:text-white">Today</b>2:00 PM</span><i class="ch li">in</i><p class="flex-1 min-w-0 max-sm:basis-full max-sm:order-3">5 mistakes that make home coffee taste flat (a thread)</p><span class="badge">Scheduled</span></li>
+            <li class="flex items-center flex-wrap sm:flex-nowrap gap-2 sm:gap-4 py-3.5 border-b border-blue-100 dark:border-[#1e3a6e]"><span class="when w-[76px] text-xs text-[#4b6484] dark:text-blue-300 flex-none"><b class="block text-[#0a1e3d] dark:text-white">Tomorrow</b>9:00 AM</span><i class="ch ig">IG</i><p class="flex-1 min-w-0 max-sm:basis-full max-sm:order-3">Cold brew pouches land this Friday. Shake, chill, done.</p><span class="badge">Scheduled</span></li>
+            <li class="flex items-center flex-wrap sm:flex-nowrap gap-2 sm:gap-4 py-3.5 border-b border-blue-100 dark:border-[#1e3a6e]"><span class="when w-[76px] text-xs text-[#4b6484] dark:text-blue-300 flex-none"><b class="block text-[#0a1e3d] dark:text-white">Tomorrow</b>6:15 PM</span><i class="ch fb">f</i><p class="flex-1 min-w-0 max-sm:basis-full max-sm:order-3">Behind the counter: roasting 40 kilos before the weekend rush</p><span class="badge">Scheduled</span></li>
+            <li class="flex items-center flex-wrap sm:flex-nowrap gap-2 sm:gap-4 py-3.5 border-b border-blue-100 dark:border-[#1e3a6e]"><span class="when w-[76px] text-xs text-[#4b6484] dark:text-blue-300 flex-none"><b class="block text-[#0a1e3d] dark:text-white">Fri, Dec 18</b>12:00 PM</span><i class="ch xx">X</i><p class="flex-1 min-w-0 max-sm:basis-full max-sm:order-3">Gift boxes for coffee lovers, from ₹499</p><span class="badge draft">Draft</span></li>
+            <li class="flex items-center flex-wrap sm:flex-nowrap gap-2 sm:gap-4 py-3.5 border-b border-blue-100 dark:border-[#1e3a6e]"><span class="when w-[76px] text-xs text-[#4b6484] dark:text-blue-300 flex-none"><b class="block text-[#0a1e3d] dark:text-white">Sat, Dec 19</b>11:30 AM</span><i class="ch ig">IG</i><p class="flex-1 min-w-0 max-sm:basis-full max-sm:order-3">From green bean to your cup: a walk through our tiny roastery</p><span class="badge">Scheduled</span></li>
+          </ul>
+        </section>
+        <div class="stackv flex flex-col gap-5 min-w-0">
+          <section class="card min-w-0">
+            <h3 class="font-semibold text-[#0a1e3d] dark:text-white mb-2">Connected channels</h3>
+            <ul class="chlist mb-3">
+              <li class="flex items-center gap-2.5 py-1.5 text-[13px]"><i class="ch ig">IG</i>upasi.studio<span class="count ml-auto text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">12 queued</span></li>
+              <li class="flex items-center gap-2.5 py-1.5 text-[13px]"><i class="ch li">in</i>Upasi Studio Co.<span class="count ml-auto text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">8 queued</span></li>
+              <li class="flex items-center gap-2.5 py-1.5 text-[13px]"><i class="ch xx">X</i>@upasistudio<span class="count ml-auto text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full">5 queued</span></li>
+              <li class="flex items-center gap-2.5 py-1.5 text-[13px]"><i class="ch fb">f</i>Upasi Studio Café<span class="count ml-auto text-[11px] font-semibold bg-[#eaf2ff] dark:bg-[#0a1a33] px-2 rounded-full"><a href="settings.html#channels">Reconnect</a></span></li>
+            </ul>
+            <a class="dashed block w-full text-center p-2.5 border-[1.5px] border-dashed border-blue-200 dark:border-[#254b8c] rounded-[10px] font-semibold text-[#4b6484] dark:text-blue-300" href="settings.html#channels">+ Connect a channel</a>
+          </section>
+          <section class="card tip !bg-[#0f2e63] dark:!bg-[#133063] text-white !border-0">
+            <h4 class="text-blue-300 text-[11px] tracking-[0.08em] font-bold">BEST TIME TO POST</h4>
+            <p class="text-[17px] font-semibold my-2">Instagram followers are most active on Thursdays at 7:00 PM.</p>
+            <a class="text-blue-300 font-semibold" href="create-post.html">Fill the slot →</a>
+          </section>
+        </div>
+      </div>
+
+      <section class="card min-w-0">
+        <h3 class="font-semibold text-[#0a1e3d] dark:text-white">This week at a glance</h3>
+        <p class="muted text-[#4b6484] dark:text-blue-300">Dec 14 – 20 · 7 posts across 4 channels</p>
+        <div class="week grid grid-cols-[repeat(7,minmax(96px,1fr))] gap-3 overflow-x-auto mt-4">
+          <div class="day today border border-blue-100 dark:border-[#1e3a6e] rounded-[10px] py-2.5 px-3 text-xs">MON · Today<b class="block text-[22px]">14</b><div><i class="dot" style="--c:#60a5fa"></i><i class="dot" style="--c:#93c5fd"></i></div>2 posts</div>
+          <div class="day border border-blue-100 dark:border-[#1e3a6e] rounded-[10px] py-2.5 px-3 text-xs">TUE<b class="block text-[22px] text-[#0a1e3d] dark:text-white">15</b><div><i class="dot" style="--c:#2563eb"></i><i class="dot" style="--c:#3b82f6"></i></div>2 posts</div>
+          <div class="day border border-blue-100 dark:border-[#1e3a6e] rounded-[10px] py-2.5 px-3 text-xs">WED<b class="block text-[22px] text-[#0a1e3d] dark:text-white">16</b><div><i class="dot" style="--c:#0f2e63"></i></div>1 post</div>
+          <div class="day best border border-blue-100 dark:border-[#1e3a6e] rounded-[10px] py-2.5 px-3 text-xs">THU · Best slot<b class="block text-[22px] text-[#0a1e3d] dark:text-white">17</b><div>&nbsp;</div><a class="badge up" href="create-post.html">+ Fill 7 PM</a></div>
+          <div class="day border border-blue-100 dark:border-[#1e3a6e] rounded-[10px] py-2.5 px-3 text-xs">FRI<b class="block text-[22px] text-[#0a1e3d] dark:text-white">18</b><div><i class="dot" style="--c:#0f2e63"></i></div>1 post · 1 draft</div>
+          <div class="day border border-blue-100 dark:border-[#1e3a6e] rounded-[10px] py-2.5 px-3 text-xs">SAT<b class="block text-[22px] text-[#0a1e3d] dark:text-white">19</b><div><i class="dot" style="--c:#2563eb"></i></div>1 post</div>
+          <div class="day border border-blue-100 dark:border-[#1e3a6e] rounded-[10px] py-2.5 px-3 text-xs">SUN<b class="block text-[22px] text-[#0a1e3d] dark:text-white">20</b><div>&nbsp;</div>Rest day</div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<dialog class="m-auto border-0 rounded-[18px] p-6 w-[min(388px,92vw)] bg-white dark:bg-[#0d203d] text-[#365075] dark:text-blue-100" id="confirm"><form method="dialog"><h2 class="text-[19px] font-semibold mt-3 mb-2 text-[#0a1e3d] dark:text-white">Delete this scheduled post?</h2><p class="muted text-[#4b6484] dark:text-blue-300">It won't be published, and its slot will open up for another post.</p>
+<label class="check flex items-center gap-2 my-4"><input class="w-[18px] h-[18px] accent-blue-700" type="checkbox" checked>Also remove the LinkedIn copy of this post</label>
+<div class="row flex items-center gap-3"><button class="btn btn-ghost btn-block" value="keep">Keep post</button><button class="btn btn-danger btn-block" value="delete">Delete post</button></div></form></dialog>
+  <script src="assets/js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>

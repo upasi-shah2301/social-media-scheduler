@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in – Queuora</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f2e63'/%3E%3Cg class='q-ink' fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='15' r='8' stroke-width='3'/%3E%3Cpath d='M15 11v4.3l2.8 1.6' stroke-width='2'/%3E%3C/g%3E%3Cpath class='q-tail' d='M20.6 20.6l5 5' fill='none' stroke='%2360a5fa' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body class="site bg-[#f5f9ff] dark:bg-[#09172e] text-[15px] text-[#365075] dark:text-blue-100">
+<div class="auth grid grid-cols-1 min-[901px]:grid-cols-[minmax(0,1fr)_min(620px,48%)] min-h-screen p-4 max-[900px]:pb-[68px]">
+  <form class="w-[min(400px,100%)] m-auto flex flex-col gap-3.5" data-next="dashboard.html">
+    <a class="logo inline-flex items-center gap-2.5 font-bold text-[20px] tracking-[-0.4px] text-[#0a1e3d] dark:text-white" href="index.html"><svg class="mark-svg flex-none w-[30px] h-[30px]" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0f2e63"/><g class="q-ink" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="8" stroke-width="3"/><path d="M15 11v4.3l2.8 1.6" stroke-width="2"/></g><path class="q-tail" d="M20.6 20.6l5 5" fill="none" stroke="#60a5fa" stroke-width="3.6" stroke-linecap="round"/></svg><span class="word font-bold tracking-[-0.5px]">Queu<em class="text-[1.14em] text-blue-600 dark:text-blue-400">ora</em></span></a>
+    <h1 class="text-[34px] font-semibold tracking-[-0.02em] leading-[1.2] mt-5 text-[#0a1e3d] dark:text-white">Welcome <em class="text-blue-600 dark:text-blue-400">back</em></h1>
+    <p class="muted text-[#4b6484] dark:text-blue-300">Your queue is waiting. Pick up where you left off.</p>
+    <button type="button" class="btn btn-ghost btn-block" data-toast="Continuing with Google…">Continue with Google</button>
+    <button type="button" class="btn btn-ghost btn-block" data-toast="Continuing with Apple…">Continue with Apple</button>
+    <div class="or flex items-center gap-3 text-[#4b6484] dark:text-blue-300 text-[13px] before:content-[''] before:flex-1 before:h-px before:bg-blue-100 dark:before:bg-[#1e3a6e] after:content-[''] after:flex-1 after:h-px after:bg-blue-100 dark:after:bg-[#1e3a6e]">or with email</div>
+    <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Email</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="email" placeholder="upasi@upasistudio.co" required></label>
+    <label class="field block"><span class="block font-semibold text-[13px] text-[#0a1e3d] dark:text-white mb-1">Password</span><input class="w-full py-2.5 px-3.5 border border-blue-200 dark:border-[#254b8c] rounded-[10px] bg-white dark:bg-[#0d203d]" type="password" placeholder="••••••••••" required></label>
+    <div class="row between flex items-center justify-between gap-3"><label class="check flex items-center gap-2"><input class="w-[18px] h-[18px] accent-blue-700" type="checkbox" checked>Keep me logged in</label><button type="button" class="btn-link" data-toast="Password reset link sent to your email">Forgot password?</button></div>
+    <button class="btn btn-primary btn-block">Log in</button>
+    <p><b>New to Queuora?</b> <a class="text-blue-700 dark:text-blue-400 font-semibold hover:underline" href="signup.html">Create an account →</a></p>
+  </form>
+  <aside class="aside hidden min-[901px]:flex bg-blue-700 dark:bg-[#0f2e63] text-white rounded-[28px] p-14 flex-col justify-center gap-8">
+    <span class="reach self-end bg-white text-[#0f2e63] rounded-full py-2 px-4 text-[13px] shadow-lg">↗ <b>5 networks</b> from one composer</span>
+    <h2 class="text-white text-[34px] leading-[1.2] font-serif italic font-normal">“Plan the week in one sitting. Let the queue handle the clock.”</h2>
+    <div class="stackv flex flex-col gap-5">
+      <article class="card post bg-white text-[#365075] dark:bg-[#0d203d] dark:text-blue-100">
+        <header class="flex items-center gap-2.5"><i class="ch ig">IG</i><div class="mr-auto"><b class="block text-[#0f2e63] dark:text-white">Upasi Studio Co.</b><span class="muted small text-xs text-[#4b6484] dark:text-blue-300">Fri, Dec 18 · 9:00 AM</span></div><span class="badge">Scheduled</span></header>
+        <div class="body flex gap-4 justify-between"><p>Cold brew pouches land this Friday. Shake, chill, done.</p><span class="thumb w-24 h-24 rounded-lg flex-none bg-gradient-to-br from-blue-100 to-blue-500"></span></div>
+        <footer class="flex justify-between items-center border-t border-blue-100 dark:border-[#1e3a6e] pt-3 text-xs text-[#4b6484] dark:text-blue-300"><span>Queued by Upasi</span><span hidden><button type="button" aria-label="Edit" data-toast="Opening post editor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/></svg></button><button type="button" aria-label="Duplicate" data-copy><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg></button><button type="button" aria-label="Delete" data-delete><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5"/></svg></button></span></footer>
+      </article>
+      <article class="card post bg-white text-[#365075] dark:bg-[#0d203d] dark:text-blue-100">
+        <header class="flex items-center gap-2.5"><i class="ch ig">IG</i><div class="mr-auto"><b class="block text-[#0f2e63] dark:text-white">Upasi Studio Co.</b><span class="muted small text-xs text-[#4b6484] dark:text-blue-300">Sat, Dec 19 · 11:30 AM</span></div><span class="badge">Scheduled</span></header>
+        <div class="body flex gap-4 justify-between"><p>From green bean to your cup: a walk through our tiny roastery.</p></div>
+        <footer class="flex justify-between items-center border-t border-blue-100 dark:border-[#1e3a6e] pt-3 text-xs text-[#4b6484] dark:text-blue-300"><span>Queued by Upasi</span><span hidden><button type="button" aria-label="Edit" data-toast="Opening post editor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/></svg></button><button type="button" aria-label="Duplicate" data-copy><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg></button><button type="button" aria-label="Delete" data-delete><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13M10 11v5M14 11v5"/></svg></button></span></footer>
+      </article>
+    </div>
+    <div><b>Inside your workspace</b><br>Two posts from this week's queue</div>
+  </aside>
+</div>
+  <script src="assets/js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+</html>
