@@ -155,12 +155,6 @@ on("form[data-saved]", "submit", (e) => {
   toast(e.currentTarget.dataset.saved);
 });
 
-// Scale the embedded product screens to fit their frames
-const fitScreen = new ResizeObserver((entries) => {
-  entries.forEach(({ target }) => target.style.setProperty("--s", target.clientWidth / 1440));
-});
-document.querySelectorAll(".ui").forEach((el) => fitScreen.observe(el));
-
 // Site header menu (marketing pages, small screens)
 const navToggle = $(".nav-toggle");
 navToggle?.addEventListener("click", () => {

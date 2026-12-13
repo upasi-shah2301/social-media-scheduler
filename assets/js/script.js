@@ -44,20 +44,6 @@ items.forEach((item) => {
   });
 });
 
-// Scale the embedded product screens to fit their frames
-const fitScreen = new ResizeObserver((entries) => {
-  entries.forEach(({ target }) => {
-    const width = target.clientWidth;
-    if (!width) return;
-    // Small frames show the app's narrower layout, so the screen stays readable
-    const screen = width < 560 ? 720 : 1440;
-    target.style.setProperty("--w", `${screen}px`);
-    target.style.setProperty("--h", `${Math.ceil(target.clientHeight * screen / width)}px`);
-    target.style.setProperty("--s", width / screen);
-  });
-});
-document.querySelectorAll(".ui").forEach((el) => fitScreen.observe(el));
-
 // Pricing: monthly or yearly amounts
 document.querySelectorAll("[data-period]").forEach((button) => {
   button.addEventListener("click", () => {
@@ -82,16 +68,28 @@ document.addEventListener("click", (event) => {
 });
 document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeDropdowns(); });
 
-// "Best Days" card: sample figures for each channel
-const insights = { All: [55, 18, 14, 8], Instagram: [52, 21, 13, 9], LinkedIn: [58, 17, 12, 8], X: [54, 19, 15, 7] };
+// "Best Days" card: sample figures for each channel, as Thu, Tue, Sat, Other (each adds up to 100)
+const insights = { All: [55, 18, 14, 13], Instagram: [30, 22, 36, 12], LinkedIn: [22, 50, 10, 18], X: [26, 14, 20, 40] };
+function drawInsight(card, name) {
+  const [thu, tue, sat, other] = insights[name];
+  const pie = card.querySelector(".pie");
+  pie.style.background = `conic-gradient(#dbeafe 0 ${other}%, #3b82f6 0 ${other + sat}%, #1d4ed8 0 ${other + sat + tue}%, #0a1e3d 0)`;
+  pie.setAttribute("aria-label", `${name}: Thursday ${thu}%, Tuesday ${tue}%, Saturday ${sat}%, other days ${other}%`);
+  // Each label sits in the middle of its slice; slices run clockwise from the top: Other, Sat, Tue, Thu
+  const starts = [other + sat + tue, other + sat, other, 0];
+  pie.querySelectorAll("b").forEach((label, i) => {
+    const share = [thu, tue, sat, other][i];
+    const angle = (starts[i] + share / 2) / 100 * 2 * Math.PI;
+    label.textContent = share + "%";
+    label.style.left = `${50 + 33 * Math.sin(angle)}%`;
+    label.style.top = `${50 - 33 * Math.cos(angle)}%`;
+  });
+}
 document.querySelectorAll("[data-insight]").forEach((option) => {
+  const card = option.closest(".card");
+  if (option.dataset.insight === "All") drawInsight(card, "All");
   option.addEventListener("click", () => {
-    const card = option.closest(".card");
-    const [a, b, c, d] = insights[option.dataset.insight];
-    const rest = 100 - a - b - c - d;
-    const light = d + rest;
-    card.querySelector(".pie").style.background = `conic-gradient(#dbeafe 0 ${light}%, #3b82f6 0 ${light + c}%, #1d4ed8 0 ${light + c + b}%, #0a1e3d 0)`;
-    card.querySelectorAll(".pie b").forEach((label, i) => { label.textContent = [a, b, c, d][i] + "%"; });
+    drawInsight(card, option.dataset.insight);
     card.querySelector(".dd-btn").textContent = option.dataset.insight + " ▾";
   });
 });

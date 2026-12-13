@@ -262,12 +262,14 @@
   /* ---- Embedded product screen scaling (.ui) ---- */
   .ui {
     @apply relative block w-full aspect-[45/32] overflow-hidden bg-[#f5f9ff] dark:bg-[#071326];
+    container-type: inline-size;
   }
-  .ui iframe {
-    position: absolute; top: 0; left: 0;
-    width: var(--w, 1440px); height: var(--h, 1024px);
-    border: 0; pointer-events: none; transform-origin: 0 0;
-    transform: scale(var(--s, .25));
+  /* One screenshot shows at a time: by theme, and a narrower layout in small frames */
+  .ui img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: top left; display: none; }
+  html:not([data-theme="dark"]) .ui img.light, html[data-theme="dark"] .ui img.dark { display: block; }
+  @container (max-width: 559.98px) {
+    html:not([data-theme="dark"]) .ui img.light, html[data-theme="dark"] .ui img.dark { display: none; }
+    html:not([data-theme="dark"]) .ui img.light-sm, html[data-theme="dark"] .ui img.dark-sm { display: block; }
   }
 
   /* ---- Floating feature cards & live "Post published" toast ---- */
@@ -314,6 +316,7 @@
     background: conic-gradient(#dbeafe 0 8%, #3b82f6 0 27%, #1d4ed8 0 45%, #0a1e3d 0);
   }
   .pie b { position: absolute; transform: translate(-50%, -50%); font-size: 11px; color: #fff; }
+  html[data-theme="dark"] :is(.pie, .insights .legend i:first-child, .legend span:first-child > i) { box-shadow: 0 0 0 1px #3b5c99; }
   .track span { display: block; width: var(--w); height: 100%; border-radius: inherit; background: var(--c); }
   html[data-theme="dark"] .track span { filter: brightness(1.4); }
 
@@ -371,8 +374,17 @@
 
   /* ---- Composer interactive states ---- */
   .chip { @apply flex items-center gap-2 border border-blue-100 dark:border-[#1e3a6e] rounded-full py-1.5 pl-1.5 pr-3.5 font-semibold text-[13px] opacity-60; }
-  .chip[aria-pressed="true"] { @apply opacity-100 border-[1.5px] border-blue-700 bg-blue-100 dark:border-blue-500 dark:bg-[#152e59]; }
-  .chip[aria-pressed="true"]::after { content: "✓"; @apply text-blue-700 dark:text-blue-400; }
+  /* A selected channel takes a light tint of its own logo colour */
+  .chip[aria-pressed="true"] { @apply opacity-100 border-[1.5px]; border-color: var(--brand); background: var(--tint); }
+  .chip[aria-pressed="true"]::after { content: "✓"; color: var(--brand); }
+  .chip[data-net="ig"] { --brand: #d62976; --tint: #fde7f1; }
+  .chip[data-net="li"] { --brand: #0a66c2; --tint: #dcf1fb; }
+  .chip[data-net="x"]  { --brand: #111827; --tint: #e5e7eb; }
+  .chip[data-net="fb"] { --brand: #4f46e5; --tint: #e6e6fd; }
+  html[data-theme="dark"] .chip[data-net="ig"] { --brand: #f472b6; --tint: #3d1a3a; }
+  html[data-theme="dark"] .chip[data-net="li"] { --brand: #38bdf8; --tint: #0c3350; }
+  html[data-theme="dark"] .chip[data-net="x"]  { --brand: #d1d5db; --tint: #2b3240; }
+  html[data-theme="dark"] .chip[data-net="fb"] { --brand: #a5b4fc; --tint: #272a63; }
   .counter { @apply text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[#eaf2ff] dark:bg-[#0a1a33]; }
   .over, .counter.over { @apply bg-red-50 text-red-600 dark:bg-[#3a1616] dark:text-red-400; }
   .bars i { flex: 1; height: var(--h); background: rgba(255, 255, 255, .15); border-radius: 4px; }
