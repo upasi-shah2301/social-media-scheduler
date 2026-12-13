@@ -170,3 +170,6 @@ document.querySelectorAll('.site-header .nav .dd').forEach((dd) => {
     if (dd.dataset.hover && event.detail) { event.stopPropagation(); set(true); }
   });
 });
+
+// Footer copyright: always the current year
+document.querySelectorAll("[data-year]").forEach((year) => { year.textContent = new Date().getFullYear(); });

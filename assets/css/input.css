@@ -248,6 +248,8 @@
     transition: translate .35s cubic-bezier(.6, 0, .2, 1);
     transition-delay: calc(var(--i) * 18ms);
   }
+  /* Button labels keep their own colour while the letters roll */
+  :is(.btn, .hbtn) w-b { text-shadow: 0 1.3em currentColor; }
   @media (hover: hover) {
     .btn:hover w-b, .hbtn:hover w-b,
     .site-header .nav > a:hover w-b, .site-header .nav .dd-btn:hover w-b,
@@ -327,7 +329,7 @@
   .footer-brand .mark-svg .q-tail { stroke: #2563eb; }
 
   /* ---- Pricing / Audience / List checkmarks & billing toggle ---- */
-  .billing button.on { @apply bg-blue-600 text-white dark:bg-blue-600; }
+  .billing button.on { @apply bg-blue-600 !text-white dark:bg-blue-600; }
   .price ul li::before, .audience ul li::before { content: "✓  "; white-space: pre; color: #1d4ed8; font-weight: 700; }
   .price.hot ul li::before { color: #93c5fd; }
   .aside ul li::before { content: "✓"; color: #93c5fd; margin-right: 10px; }
