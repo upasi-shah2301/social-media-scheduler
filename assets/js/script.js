@@ -116,6 +116,7 @@ document.querySelectorAll("[data-insight]").forEach((option) => {
       word.setAttribute('aria-hidden', 'true');
       [...value.trim()].forEach((char) => {
         const letter = document.createElement('w-l');
+        if (char === '↗') letter.className = 'go';
         const inner = document.createElement('w-b');
         inner.textContent = char;
         inner.style.setProperty('--i', i++);

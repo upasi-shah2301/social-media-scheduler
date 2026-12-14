@@ -75,7 +75,7 @@
   enter(".site-header .brand, .site-header .nav > *, .site-header .actions > *", { y: -16, stagger: 0.05, duration: 0.5 });
   enter(".hero-copy > *, .price-head > *", { stagger: 0.12 }, 0.15);
   enter(".hero-stage > *", { y: 60, stagger: 0.15, duration: 0.9 }, 0.5);
-  enter(".hills svg", { y: 80, stagger: 0.12, duration: 1.2 });
+  enter(".hero-cal", { y: 0, duration: 1.2 });
   reveal([
     ".logos h2", ".logo-row li", ".split > div", ".section-head:not(.price-head) > *", ".tool",
     ".testimonials-head > *", ".quote", ".cta > *", ".footer-cols > div", ".footer-bottom",
